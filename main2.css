@@ -1,397 +1,129 @@
-<!DOCTYPE html>
-<html lang="en">
-
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Trishaa Saravanan | Data Analytics Portfolio</title>
-
-<!-- Professional Google Fonts -->
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-
-<style>
-
-/* GLOBAL STYLING */
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-html {
-    scroll-behavior: smooth;
-}
-
+/* GENERAL */
 body {
-    font-family: 'DM Sans', sans-serif;
-    background: #F7F8FA;
-    color: #172B4D;
+    background-color: #F8F9FA;
+    color: #333;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
-/* NAVIGATION */
-
+/* NAVBAR */
 .navbar {
-    width: 100%;
-    padding: 22px 9%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    background: #101D32;
+    background-color: #0A192F !important;
 }
 
-.logo {
-    font-family: 'Playfair Display', serif;
-    font-size: 25px;
-    font-weight: 700;
-    color: #DDBB75;
+.navbar-brand {
+    color: #F4D35E !important;
+    font-weight: bold;
 }
 
-.nav-links {
-    display: flex;
-    gap: 35px;
+.nav-link {
+    color: #ffffff !important;
 }
 
-.nav-links a {
-    text-decoration: none;
-    color: #FFFFFF;
-    font-size: 14px;
-    transition: 0.3s;
+.nav-link:hover {
+    color: #00BFA6 !important;
 }
 
-.nav-links a:hover {
-    color: #DDBB75;
-}
-
-/* HERO SECTION */
-
+/* HERO */
 .hero {
-    min-height: 570px;
+    background: linear-gradient(135deg, #0A192F, #112240);
+    color: #ffffff;
     padding: 100px 20px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-
-    background: linear-gradient(
-        120deg,
-        #101D32,
-        #172F4D,
-        #203C56
-    );
-
-    position: relative;
-    overflow: hidden;
 }
 
-/* Decorative circles */
-
-.hero::before {
-    content: "";
-    position: absolute;
-    width: 350px;
-    height: 350px;
-    border: 1px solid rgba(221,187,117,0.15);
-    border-radius: 50%;
-    top: -150px;
-    right: -80px;
-}
-
-.hero::after {
-    content: "";
-    position: absolute;
-    width: 250px;
-    height: 250px;
-    border: 1px solid rgba(221,187,117,0.12);
-    border-radius: 50%;
-    bottom: -130px;
-    left: -60px;
-}
-
-.hero-content {
-    max-width: 1000px;
-    position: relative;
-    z-index: 1;
-    animation: fadeUp 1.2s ease;
-}
-
-/* INTRODUCTION LABEL */
-
-.tagline {
-    color: #DDBB75;
-    font-size: 13px;
-    letter-spacing: 4px;
-    text-transform: uppercase;
-    margin-bottom: 25px;
-    font-weight: 600;
-}
-
-/* MAIN HEADING */
-
-.hero h1 {
-    font-family: 'Playfair Display', serif;
-    font-size: clamp(38px, 6vw, 68px);
-    color: #FFFFFF;
-    margin-bottom: 20px;
-    font-weight: 700;
-}
-
-.hero h1 span {
-    color: #DDBB75;
-}
-
-/* SUBHEADING */
-
-.subtitle {
-    font-size: 17px;
-    color: #A9DCD5;
-    line-height: 1.8;
-    margin-bottom: 25px;
-    font-weight: 500;
-}
-
-/* DESCRIPTION */
-
-.description {
-    max-width: 820px;
-    margin: auto;
-    color: #D5DFEA;
-    font-size: 15px;
-    line-height: 2;
-    font-weight: 300;
-}
-
-/* SKILLS */
-
-.skills {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 12px;
-    margin-top: 35px;
-}
-
-.skills span {
-    border: 1px solid rgba(221,187,117,0.5);
-    padding: 10px 20px;
-    border-radius: 4px;
-    color: #F1D9A8;
-    font-size: 13px;
-    transition: 0.3s;
-}
-
-.skills span:hover {
-    background: #DDBB75;
-    color: #101D32;
-    transform: translateY(-4px);
+.highlight {
+    color: #F4D35E;
+    font-weight: bold;
 }
 
 /* BUTTON */
-
-.button {
-    display: inline-block;
-    margin-top: 40px;
-    padding: 15px 35px;
-    background: #DDBB75;
-    color: #101D32;
-    text-decoration: none;
-    font-size: 14px;
-    font-weight: 700;
-    letter-spacing: 0.5px;
-    border-radius: 4px;
+.custom-btn {
+    background-color: #00BFA6;
+    color: #fff;
+    border: none;
+    border-radius: 25px;
+    padding: 10px 20px;
     transition: 0.3s;
 }
 
-.button:hover {
-    background: #FFFFFF;
-    transform: translateY(-3px);
+.custom-btn:hover {
+    background-color: #009e8e;
+    color: #fff;
 }
 
-/* PORTFOLIO SECTION */
-
-.portfolio {
-    padding: 75px 9%;
-    text-align: center;
-    background: #F7F8FA;
+/* CARDS */
+.fancy-card {
+    border: none;
+    border-radius: 12px;
+    transition: 0.3s;
+    background-color: #ffffff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
 }
 
-.portfolio h2 {
-    font-family: 'Playfair Display', serif;
-    font-size: 36px;
-    color: #172B4D;
-    margin-bottom: 15px;
+.fancy-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
 }
 
-.portfolio p {
-    color: #667085;
-    font-size: 15px;
+.card-title {
+    color: #0A192F;
+    font-weight: bold;
+}
+
+.card-text {
+    color: #555;
+}
+
+/* SECTION TITLES */
+h2 {
+    color: #0A192F;
+    font-weight: bold;
+}
+
+.intro {
+    color: #666;
+}
+
+/* CONTACT FORM */
+.form-div {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.form-control:focus {
+    border-color: #00BFA6;
+    box-shadow: 0 0 5px rgba(0, 191, 166, 0.3);
 }
 
 /* FOOTER */
+#footer {
+    background-color: #0A192F;
+    padding: 20px 0;
+}
 
-footer {
-    background: #101D32;
+.socicons-list {
+    list-style: none;
     text-align: center;
-    padding: 25px;
-    color: #C5CED8;
-    font-size: 13px;
+    padding: 0;
 }
 
-/* ANIMATION */
-
-@keyframes fadeUp {
-
-    from {
-        opacity: 0;
-        transform: translateY(30px);
-    }
-
-    to {
-        opacity: 1;
-        transform: translateY(0);
-    }
-
+.socicons-list li {
+    display: inline-block;
+    margin: 0 10px;
 }
 
-/* MOBILE RESPONSIVENESS */
-
-@media(max-width: 768px) {
-
-    .navbar {
-        flex-direction: column;
-        gap: 18px;
-    }
-
-    .nav-links {
-        gap: 18px;
-    }
-
-    .hero {
-        padding: 80px 20px;
-    }
-
-    .hero h1 {
-        font-size: 40px;
-    }
-
-    .subtitle {
-        font-size: 14px;
-    }
-
-    .description {
-        font-size: 14px;
-    }
-
-    .portfolio h2 {
-        font-size: 29px;
-    }
-
+.socicons-list a {
+    color: #ffffff;
+    font-size: 20px;
+    transition: 0.3s;
 }
 
-</style>
-</head>
+.socicons-list a:hover {
+    color: #00BFA6;
+}
 
-<body>
-
-<!-- NAVIGATION -->
-
-<nav class="navbar">
-
-    <div class="logo">Trishaa Saravanan</div>
-
-    <div class="nav-links">
-        <a href="#home">Home</a>
-        <a href="#portfolio">Portfolio Areas</a>
-        <a href="#contact">Contact</a>
-    </div>
-
-</nav>
-
-
-<!-- HERO / COVER PAGE -->
-
-<section class="hero" id="home">
-
-    <div class="hero-content">
-
-        <div class="tagline">
-            DATA ANALYTICS | BUSINESS INTELLIGENCE
-        </div>
-
-        <h1>
-            Hello, I'm <span>Trishaa Saravanan</span>
-        </h1>
-
-        <div class="subtitle">
-
-            MSc Business Data Analytics Student |
-            Data Analytics & Business Intelligence
-
-        </div>
-
-        <p class="description">
-
-            Currently pursuing an MSc in Business Data Analytics
-            at Anglia Ruskin University, with a strong interest in
-            transforming complex data into meaningful business insights.
-
-            With three years of professional experience in Learning
-            & Development at Hitachi Energy, I combine business
-            understanding, analytical thinking and professional
-            experience to explore data-driven solutions.
-
-            This portfolio showcases my technical projects,
-            analytical skills and practical applications of
-            Python, SQL, Power BI and predictive analytics.
-
-        </p>
-
-
-        <!-- TECHNICAL SKILLS -->
-
-        <div class="skills">
-
-            <span>Python</span>
-            <span>SQL</span>
-            <span>Power BI</span>
-            <span>Advanced Excel</span>
-            <span>Predictive Analytics</span>
-            <span>Data Visualisation</span>
-            <span>ETL</span>
-
-        </div>
-
-
-        <a href="#portfolio" class="button">
-            EXPLORE MY PROJECTS →
-        </a>
-
-    </div>
-
-</section>
-
-
-<!-- PORTFOLIO SECTION -->
-
-<section class="portfolio" id="portfolio">
-
-    <h2>Portfolio Areas</h2>
-
-    <p>
-        Explore my projects, technical skills and data-driven solutions.
-    </p>
-
-</section>
-
-
-<!-- FOOTER -->
-
-<footer id="contact">
-
-    © 2026 Trishaa Saravanan | Data Analytics Portfolio
-
-</footer>
-
-</body>
-</html>
+/* COPYRIGHT */
+.copyright {
+    color: #777;
+}
